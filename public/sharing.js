@@ -77,7 +77,7 @@
     const out=[],facts=new Set(),seen=new Set();
     for(const [i,raw]of [...intro,...body].entries()){
       const line=String(raw||'').replace(/<[^>]*>/g,'').replace(/https?:\/\/\S+|www\.\S+/gi,'').replace(/^[•●▪✓✅📍📐💰\s-]+/u,'').trim(),key=captionLineKey(line),folded=captionFold(line);
-      if(!line||!key||/^(?:lien he|hotline|vui long truy cap|xem chi tiet|anh minh hoa|banner minh hoa|ma tin\s*$)/.test(folded)||/^(?:vi tri|dia chi|khu vuc)$/.test(folded))continue;
+      if(!line||!key||/^(?:lien he|hotline|vui long truy cap|xem chi tiet|anh minh hoa|banner minh hoa|ma tin\s*$)/.test(folded)||/^(?:vi tri|dia chi|khu vuc|uu the(?: vi tri)?|phu hop da dang mo hinh khai thac)$/.test(folded))continue;
       if(/^(?:nguồn|nguon)\s*[:=]/iu.test(line)||/(?:gia\s+(?:sang nhuong|chuyen nhuong|nhuong|trao doi|thuong luong|chot|chu)|phuong an gia|hoa hong|phi moi gioi|chu nha|doi tac|nguon\s*:)/.test(folded))continue;
       const metrics=captionFactKeys(line,listing),metricLine=/^(?:dien tich|dt\b|mat tien|mt\b|chieu ngang|gia thue|tien thue|gia ban|thue\s*\d|ban\s*\d|tang\s*\d|t\d|\d[\d.,]*\s*m)/.test(folded)&&!folded.replace(/\d+(?:[.,]\d+)*/g,' ').replace(/\b(?:dien tich|tung tang|mat tien|chieu ngang|gia thue|gia ban|tien thue|trieu dong|trieu|dong|thang|m2|mt|dt|m|ty|tr|vnd|tang|san|su dung|tu|la|rong|tong|ban|thue)\b/g,'').replace(/[\d\s]/g,'');
       if(metrics.length&&metricLine&&metrics.every(k=>facts.has(k)))continue;
