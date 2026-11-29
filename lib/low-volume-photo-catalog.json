@@ -1,0 +1,1533 @@
+[
+  {
+    "id": "context-low-villa-01",
+    "distinctOriginal": "context-low-villa-01",
+    "localSource": "../public/reference-images/context-low-villa-01.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 3,
+    "depictedFrontage": 10,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-02",
+    "distinctOriginal": "context-low-villa-02",
+    "localSource": "../public/reference-images/context-low-villa-02.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 3,
+    "depictedFrontage": 12,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-03",
+    "distinctOriginal": "context-low-villa-03",
+    "localSource": "../public/reference-images/context-low-villa-03.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 3,
+    "depictedFrontage": 15,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-04",
+    "distinctOriginal": "context-low-villa-04",
+    "localSource": "../public/reference-images/context-low-villa-04.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 4,
+    "depictedFrontage": 10,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-05",
+    "distinctOriginal": "context-low-villa-05",
+    "localSource": "../public/reference-images/context-low-villa-05.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 4,
+    "depictedFrontage": 12,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-06",
+    "distinctOriginal": "context-low-villa-06",
+    "localSource": "../public/reference-images/context-low-villa-06.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 4,
+    "depictedFrontage": 15,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-07",
+    "distinctOriginal": "context-low-villa-07",
+    "localSource": "../public/reference-images/context-low-villa-07.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 5,
+    "depictedFrontage": 10,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-08",
+    "distinctOriginal": "context-low-villa-08",
+    "localSource": "../public/reference-images/context-low-villa-08.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 5,
+    "depictedFrontage": 12,
+    "corner": false
+  },
+  {
+    "id": "context-low-villa-09",
+    "distinctOriginal": "context-low-villa-09",
+    "localSource": "../public/reference-images/context-low-villa-09.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "depictedFloors": 4,
+    "depictedFrontage": 15,
+    "corner": false
+  },
+  {
+    "id": "context-low-apartment-01",
+    "distinctOriginal": "context-low-apartment-01",
+    "localSource": "../public/reference-images/context-low-apartment-01.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-apartment-02",
+    "distinctOriginal": "context-low-apartment-02",
+    "localSource": "../public/reference-images/context-low-apartment-02.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-apartment-03",
+    "distinctOriginal": "context-low-apartment-03",
+    "localSource": "../public/reference-images/context-low-apartment-03.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-apartment-04",
+    "distinctOriginal": "context-low-apartment-04",
+    "localSource": "../public/reference-images/context-low-apartment-04.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-apartment-05",
+    "distinctOriginal": "context-low-apartment-05",
+    "localSource": "../public/reference-images/context-low-apartment-05.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-apartment-06",
+    "distinctOriginal": "context-low-apartment-06",
+    "localSource": "../public/reference-images/context-low-apartment-06.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-apartment-07",
+    "distinctOriginal": "context-low-apartment-07",
+    "localSource": "../public/reference-images/context-low-apartment-07.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-apartment-08",
+    "distinctOriginal": "context-low-apartment-08",
+    "localSource": "../public/reference-images/context-low-apartment-08.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-apartment-09",
+    "distinctOriginal": "context-low-apartment-09",
+    "localSource": "../public/reference-images/context-low-apartment-09.jpg",
+    "category": "Căn hộ chung cư",
+    "types": [
+      "Căn hộ chung cư"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-serviced-01",
+    "distinctOriginal": "context-low-serviced-01",
+    "localSource": "../public/reference-images/context-low-serviced-01.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-serviced-02",
+    "distinctOriginal": "context-low-serviced-02",
+    "localSource": "../public/reference-images/context-low-serviced-02.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-serviced-03",
+    "distinctOriginal": "context-low-serviced-03",
+    "localSource": "../public/reference-images/context-low-serviced-03.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-serviced-04",
+    "distinctOriginal": "context-low-serviced-04",
+    "localSource": "../public/reference-images/context-low-serviced-04.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-serviced-05",
+    "distinctOriginal": "context-low-serviced-05",
+    "localSource": "../public/reference-images/context-low-serviced-05.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-serviced-06",
+    "distinctOriginal": "context-low-serviced-06",
+    "localSource": "../public/reference-images/context-low-serviced-06.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-serviced-07",
+    "distinctOriginal": "context-low-serviced-07",
+    "localSource": "../public/reference-images/context-low-serviced-07.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-serviced-08",
+    "distinctOriginal": "context-low-serviced-08",
+    "localSource": "../public/reference-images/context-low-serviced-08.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-serviced-09",
+    "distinctOriginal": "context-low-serviced-09",
+    "localSource": "../public/reference-images/context-low-serviced-09.jpg",
+    "category": "Căn hộ dịch vụ",
+    "types": [
+      "Căn hộ dịch vụ"
+    ],
+    "scene": "apartment",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-kiosk-01",
+    "distinctOriginal": "context-low-kiosk-01",
+    "localSource": "../public/reference-images/context-low-kiosk-01.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-kiosk-02",
+    "distinctOriginal": "context-low-kiosk-02",
+    "localSource": "../public/reference-images/context-low-kiosk-02.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-kiosk-03",
+    "distinctOriginal": "context-low-kiosk-03",
+    "localSource": "../public/reference-images/context-low-kiosk-03.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-kiosk-04",
+    "distinctOriginal": "context-low-kiosk-04",
+    "localSource": "../public/reference-images/context-low-kiosk-04.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-kiosk-05",
+    "distinctOriginal": "context-low-kiosk-05",
+    "localSource": "../public/reference-images/context-low-kiosk-05.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-kiosk-06",
+    "distinctOriginal": "context-low-kiosk-06",
+    "localSource": "../public/reference-images/context-low-kiosk-06.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-kiosk-07",
+    "distinctOriginal": "context-low-kiosk-07",
+    "localSource": "../public/reference-images/context-low-kiosk-07.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-kiosk-08",
+    "distinctOriginal": "context-low-kiosk-08",
+    "localSource": "../public/reference-images/context-low-kiosk-08.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-kiosk-09",
+    "distinctOriginal": "context-low-kiosk-09",
+    "localSource": "../public/reference-images/context-low-kiosk-09.jpg",
+    "category": "Ki-ốt",
+    "types": [
+      "Ki-ốt"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-room-01",
+    "distinctOriginal": "context-low-room-01",
+    "localSource": "../public/reference-images/context-low-room-01.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-02",
+    "distinctOriginal": "context-low-room-02",
+    "localSource": "../public/reference-images/context-low-room-02.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-03",
+    "distinctOriginal": "context-low-room-03",
+    "localSource": "../public/reference-images/context-low-room-03.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-04",
+    "distinctOriginal": "context-low-room-04",
+    "localSource": "../public/reference-images/context-low-room-04.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-05",
+    "distinctOriginal": "context-low-room-05",
+    "localSource": "../public/reference-images/context-low-room-05.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-06",
+    "distinctOriginal": "context-low-room-06",
+    "localSource": "../public/reference-images/context-low-room-06.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-07",
+    "distinctOriginal": "context-low-room-07",
+    "localSource": "../public/reference-images/context-low-room-07.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-08",
+    "distinctOriginal": "context-low-room-08",
+    "localSource": "../public/reference-images/context-low-room-08.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-room-09",
+    "distinctOriginal": "context-low-room-09",
+    "localSource": "../public/reference-images/context-low-room-09.jpg",
+    "category": "Phòng trọ",
+    "types": [
+      "Phòng trọ"
+    ],
+    "scene": "house",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-hotel-01",
+    "distinctOriginal": "context-low-hotel-01",
+    "localSource": "../public/reference-images/context-low-hotel-01.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-02",
+    "distinctOriginal": "context-low-hotel-02",
+    "localSource": "../public/reference-images/context-low-hotel-02.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-03",
+    "distinctOriginal": "context-low-hotel-03",
+    "localSource": "../public/reference-images/context-low-hotel-03.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-04",
+    "distinctOriginal": "context-low-hotel-04",
+    "localSource": "../public/reference-images/context-low-hotel-04.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-05",
+    "distinctOriginal": "context-low-hotel-05",
+    "localSource": "../public/reference-images/context-low-hotel-05.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-06",
+    "distinctOriginal": "context-low-hotel-06",
+    "localSource": "../public/reference-images/context-low-hotel-06.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-07",
+    "distinctOriginal": "context-low-hotel-07",
+    "localSource": "../public/reference-images/context-low-hotel-07.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-08",
+    "distinctOriginal": "context-low-hotel-08",
+    "localSource": "../public/reference-images/context-low-hotel-08.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-hotel-09",
+    "distinctOriginal": "context-low-hotel-09",
+    "localSource": "../public/reference-images/context-low-hotel-09.jpg",
+    "category": "Khách sạn - Nhà nghỉ",
+    "types": [
+      "Khách sạn - Nhà nghỉ"
+    ],
+    "scene": "hotel",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-01",
+    "distinctOriginal": "context-low-project-01",
+    "localSource": "../public/reference-images/context-low-project-01.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-02",
+    "distinctOriginal": "context-low-project-02",
+    "localSource": "../public/reference-images/context-low-project-02.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-03",
+    "distinctOriginal": "context-low-project-03",
+    "localSource": "../public/reference-images/context-low-project-03.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-04",
+    "distinctOriginal": "context-low-project-04",
+    "localSource": "../public/reference-images/context-low-project-04.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "environment": "coast"
+  },
+  {
+    "id": "context-low-project-05",
+    "distinctOriginal": "context-low-project-05",
+    "localSource": "../public/reference-images/context-low-project-05.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-06",
+    "distinctOriginal": "context-low-project-06",
+    "localSource": "../public/reference-images/context-low-project-06.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-07",
+    "distinctOriginal": "context-low-project-07",
+    "localSource": "../public/reference-images/context-low-project-07.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-08",
+    "distinctOriginal": "context-low-project-08",
+    "localSource": "../public/reference-images/context-low-project-08.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-project-09",
+    "distinctOriginal": "context-low-project-09",
+    "localSource": "../public/reference-images/context-low-project-09.jpg",
+    "category": "Các Dự Án Lớn",
+    "types": [
+      "Các Dự Án Lớn"
+    ],
+    "scene": "project",
+    "setting": "aerial",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-low-other-01",
+    "distinctOriginal": "context-low-other-01",
+    "localSource": "../public/reference-images/context-low-other-01.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-other-02",
+    "distinctOriginal": "context-low-other-02",
+    "localSource": "../public/reference-images/context-low-other-02.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-other-03",
+    "distinctOriginal": "context-low-other-03",
+    "localSource": "../public/reference-images/context-low-other-03.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-other-04",
+    "distinctOriginal": "context-low-other-04",
+    "localSource": "../public/reference-images/context-low-other-04.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-other-05",
+    "distinctOriginal": "context-low-other-05",
+    "localSource": "../public/reference-images/context-low-other-05.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-other-06",
+    "distinctOriginal": "context-low-other-06",
+    "localSource": "../public/reference-images/context-low-other-06.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-other-07",
+    "distinctOriginal": "context-low-other-07",
+    "localSource": "../public/reference-images/context-low-other-07.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-other-08",
+    "distinctOriginal": "context-low-other-08",
+    "localSource": "../public/reference-images/context-low-other-08.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-other-09",
+    "distinctOriginal": "context-low-other-09",
+    "localSource": "../public/reference-images/context-low-other-09.jpg",
+    "category": "Bất động sản khác",
+    "types": [
+      "Bất động sản khác"
+    ],
+    "scene": "shop",
+    "setting": "interior",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-urban-01",
+    "distinctOriginal": "context-low-land-urban-01",
+    "localSource": "../public/reference-images/context-low-land-urban-01.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-land-urban-02",
+    "distinctOriginal": "context-low-land-urban-02",
+    "localSource": "../public/reference-images/context-low-land-urban-02.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-land-urban-03",
+    "distinctOriginal": "context-low-land-urban-03",
+    "localSource": "../public/reference-images/context-low-land-urban-03.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "small"
+  },
+  {
+    "id": "context-low-land-urban-04",
+    "distinctOriginal": "context-low-land-urban-04",
+    "localSource": "../public/reference-images/context-low-land-urban-04.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-land-urban-05",
+    "distinctOriginal": "context-low-land-urban-05",
+    "localSource": "../public/reference-images/context-low-land-urban-05.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-land-urban-06",
+    "distinctOriginal": "context-low-land-urban-06",
+    "localSource": "../public/reference-images/context-low-land-urban-06.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-land-urban-07",
+    "distinctOriginal": "context-low-land-urban-07",
+    "localSource": "../public/reference-images/context-low-land-urban-07.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-urban-08",
+    "distinctOriginal": "context-low-land-urban-08",
+    "localSource": "../public/reference-images/context-low-land-urban-08.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-urban-09",
+    "distinctOriginal": "context-low-land-urban-09",
+    "localSource": "../public/reference-images/context-low-land-urban-09.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-01",
+    "distinctOriginal": "context-low-land-edge-01",
+    "localSource": "../public/reference-images/context-low-land-edge-01.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-02",
+    "distinctOriginal": "context-low-land-edge-02",
+    "localSource": "../public/reference-images/context-low-land-edge-02.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-03",
+    "distinctOriginal": "context-low-land-edge-03",
+    "localSource": "../public/reference-images/context-low-land-edge-03.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-04",
+    "distinctOriginal": "context-low-land-edge-04",
+    "localSource": "../public/reference-images/context-low-land-edge-04.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-05",
+    "distinctOriginal": "context-low-land-edge-05",
+    "localSource": "../public/reference-images/context-low-land-edge-05.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-06",
+    "distinctOriginal": "context-low-land-edge-06",
+    "localSource": "../public/reference-images/context-low-land-edge-06.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-07",
+    "distinctOriginal": "context-low-land-edge-07",
+    "localSource": "../public/reference-images/context-low-land-edge-07.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-08",
+    "distinctOriginal": "context-low-land-edge-08",
+    "localSource": "../public/reference-images/context-low-land-edge-08.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-edge-09",
+    "distinctOriginal": "context-low-land-edge-09",
+    "localSource": "../public/reference-images/context-low-land-edge-09.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-01",
+    "distinctOriginal": "context-low-land-rural-01",
+    "localSource": "../public/reference-images/context-low-land-rural-01.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-02",
+    "distinctOriginal": "context-low-land-rural-02",
+    "localSource": "../public/reference-images/context-low-land-rural-02.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-03",
+    "distinctOriginal": "context-low-land-rural-03",
+    "localSource": "../public/reference-images/context-low-land-rural-03.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-04",
+    "distinctOriginal": "context-low-land-rural-04",
+    "localSource": "../public/reference-images/context-low-land-rural-04.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-05",
+    "distinctOriginal": "context-low-land-rural-05",
+    "localSource": "../public/reference-images/context-low-land-rural-05.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-06",
+    "distinctOriginal": "context-low-land-rural-06",
+    "localSource": "../public/reference-images/context-low-land-rural-06.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-07",
+    "distinctOriginal": "context-low-land-rural-07",
+    "localSource": "../public/reference-images/context-low-land-rural-07.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-08",
+    "distinctOriginal": "context-low-land-rural-08",
+    "localSource": "../public/reference-images/context-low-land-rural-08.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-rural-09",
+    "distinctOriginal": "context-low-land-rural-09",
+    "localSource": "../public/reference-images/context-low-land-rural-09.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-special-03",
+    "distinctOriginal": "context-low-land-special-03",
+    "localSource": "../public/reference-images/context-low-land-special-03.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "medium"
+  },
+  {
+    "id": "context-low-land-special-04",
+    "distinctOriginal": "context-low-land-special-04",
+    "localSource": "../public/reference-images/context-low-land-special-04.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  },
+  {
+    "id": "context-low-land-special-05",
+    "distinctOriginal": "context-low-land-special-05",
+    "localSource": "../public/reference-images/context-low-land-special-05.jpg",
+    "category": "Đất cho thuê",
+    "types": [
+      "Đất cho thuê"
+    ],
+    "scene": "land",
+    "setting": "land",
+    "sourceBatch": "low-volume-20261129",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property",
+    "scale": "large"
+  }
+]

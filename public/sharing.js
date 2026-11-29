@@ -96,6 +96,15 @@
       return ok;
     }
   }
+  async function copyLink(listing,element){
+    const link=url(listing);let ok=false;
+    try{await navigator.clipboard.writeText(link);ok=true;}catch{
+      const field=document.createElement('textarea');field.value=link;field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();try{ok=document.execCommand('copy');}catch{}field.remove();
+    }
+    if(ok){status(element,'Đã sao chép liên kết bài viết.');const label=element.dataset.linkCopyLabel||element.textContent;element.dataset.linkCopyLabel=label;element.textContent='Đã chép liên kết';element.setAttribute('aria-live','polite');setTimeout(()=>{if(element.isConnected)element.textContent=label;},1800);}
+    else{const host=element.closest('.sharing-tools,.card-share')||element.parentElement;host.querySelector('.share-link-fallback')?.remove();const box=document.createElement('label');box.className='share-link-fallback';box.textContent='Chọn và sao chép liên kết:';const input=document.createElement('input');input.type='text';input.readOnly=true;input.value=link;input.setAttribute('aria-label','Liên kết bài viết');box.append(input);host.append(box);input.focus();input.select();status(element,'Trình duyệt chưa cho sao chép tự động. Anh/chị có thể sao chép liên kết trong ô vừa hiện.');}
+    return ok;
+  }
   async function publicImageSources(listing){
     if(!String(listing.slug||'').startsWith('live-'))return imageSources(listing);
     const r=await fetch('/api/files?action=public-media&slug='+encodeURIComponent(listing.slug),{cache:'no-store'});if(!r.ok)throw Error('Chưa kiểm tra được ảnh công khai.');const data=await r.json();return data.media.length?data.media.map(m=>'/api/files?action=media&public=1&id='+encodeURIComponent(m.id)+'&slug='+encodeURIComponent(listing.slug)):['/banner.png'];
@@ -205,19 +214,21 @@
     return dialog;
   }
   function markup(listing) {
-    return `<div class="sharing-tools"><div class="share-buttons"><button type="button" data-share-id="${listing.id}" data-share-action="copy">Sao chép bài đăng</button><button type="button" data-share-id="${listing.id}" data-share-action="native">Chia sẻ bài & ảnh</button><a data-share-id="${listing.id}" data-share-action="facebook" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url(listing))}" target="_blank" rel="noopener noreferrer">Facebook · Bài & ảnh</a><a data-share-id="${listing.id}" data-share-action="zalo" href="https://chat.zalo.me/" target="_blank" rel="noopener noreferrer">Zalo</a></div><p class="share-status" role="status"></p><p class="sharing-note">Bấm Facebook/Zalo để chuẩn bị bài và ảnh. Trên thiết bị hỗ trợ, dùng bảng chia sẻ; trên máy tính có nút sao chép bài, sao chép ảnh và tải ảnh. Anh/chị chọn nơi đăng rồi xác nhận trong ứng dụng.</p></div>`;
+    return `<div class="sharing-tools"><div class="share-buttons"><button type="button" data-share-id="${listing.id}" data-share-action="copy">Sao chép bài đăng</button><button type="button" data-share-id="${listing.id}" data-share-action="copy-link">Sao chép liên kết</button><button type="button" data-share-id="${listing.id}" data-share-action="native">Chia sẻ bài & ảnh</button><a data-share-id="${listing.id}" data-share-action="facebook" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url(listing))}" target="_blank" rel="noopener noreferrer">Facebook · Bài & ảnh</a><a data-share-id="${listing.id}" data-share-action="zalo" href="https://chat.zalo.me/" target="_blank" rel="noopener noreferrer">Zalo</a></div><p class="share-status" role="status"></p><p class="sharing-note">Bấm Facebook/Zalo để chuẩn bị bài và ảnh. Trên thiết bị hỗ trợ, dùng bảng chia sẻ; trên máy tính có nút sao chép bài, sao chép ảnh và tải ảnh. Anh/chị chọn nơi đăng rồi xác nhận trong ứng dụng.</p></div>`;
   }
   document.addEventListener('click', event => {
     const target = event.target.closest('[data-share-action]'); if (!target) return;
     const raw = window.RENTAL_LISTINGS?.find(h => h.id === Number(target.dataset.shareId)); const listing=raw?transactionView(raw,new URLSearchParams(location.search).get('transaction')==='sale'?'sale':'rent'):null; if (!listing) return;
     const action = target.dataset.shareAction;
-    if (action === 'copy') copy(listing, target);
+    if (action === 'copy-link') copyLink(listing,target);
+    else if (action === 'copy') copy(listing, target);
     else if (action === 'native') share(listing, target);
     else if (action === 'facebook') {event.preventDefault();composer(listing,target,'facebook');}
     else if (action === 'zalo') {event.preventDefault();composer(listing,target,'zalo');}
   });
   document.addEventListener('pointerover', event => {
     const element = event.target.closest('[data-share-id]');
+    if(element?.dataset.shareAction==='copy-link')return;
     if (element) { const listing = window.RENTAL_LISTINGS?.find(h => h.id === Number(element.dataset.shareId)); if (listing) {prepare(listing);if(element.dataset.shareAction!=='copy')prepareAll(listing).catch(()=>{});} }
   });
   window.addEventListener('pagehide',()=>document.querySelector('#share-composer')?.close());
@@ -229,5 +240,5 @@
   for(const name of ['admin-session','member-session'])window.addEventListener(name,()=>{clearPrivate();scanPrivate();});
   document.addEventListener('visibilitychange',()=>{clearPrivate();if(document.visibilityState!=='hidden')scanPrivate();});window.addEventListener('pagehide',clearPrivate);
   new MutationObserver(scanPrivate).observe(document.body,{childList:true,subtree:true});scanPrivate();
-  window.RentalSharing = {detailKey,detailCovered,detailFacts,technicalDetail,isSale,isDual,supportsTransaction,transactionView,register,priceText,sizeText,transferText,url, text, copy, share, prepare, markup, escape, prepareAll,composer,publicCaption,photoBundle,invalidate:listing=>{files.delete(listing.id);albums.delete(listing.id);readyFiles.delete(listing.id)}};
+  window.RentalSharing = {detailKey,detailCovered,detailFacts,technicalDetail,isSale,isDual,supportsTransaction,transactionView,register,priceText,sizeText,transferText,url, text, copy, share, prepare, markup, escape, prepareAll,composer,copyLink,publicCaption,photoBundle,invalidate:listing=>{files.delete(listing.id);albums.delete(listing.id);readyFiles.delete(listing.id)}};
 })();
