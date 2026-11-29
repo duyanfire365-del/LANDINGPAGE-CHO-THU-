@@ -58,8 +58,40 @@
       if(technicalDetail(line)||detailCovered(line,[post.description,...out].join('\n')))continue;out.push(line);
     }return out;
   }
+  const captionNumber=value=>{let raw=String(value).replace(/\s/g,'');if(raw.includes('.')&&raw.includes(',')){const decimal=raw.lastIndexOf('.')>raw.lastIndexOf(',')?'.':',';raw=raw.replace(decimal==='.'?/,/g:/\./g,'').replace(decimal,'.');}else{const parts=raw.split(/[.,]/);if(parts.length>1)raw=parts.slice(1).every(p=>p.length===3)?parts.join(''):parts.length===2?parts.join('.'):raw;}const n=Number(raw);return Number.isFinite(n)?n:raw;};
+  function captionFactKeys(value,listing){
+    const s=String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLowerCase().replace(/m\s*(?:²|\^\s*2)/g,'m2');
+    if(/\b(?:khong|chua)\b/.test(s))return [];
+    const keys=[],n='(\\d+(?:[.,]\\d+)*)',floor=s.match(/^(?:tang|t)\s*(\d+)\s*[:=]/)?.[1]||'main';
+    for(const m of s.matchAll(new RegExp(n+'\\s*m2\\b','g')))keys.push('area:'+floor+':'+captionNumber(m[1]));
+    for(const m of s.matchAll(new RegExp('(?:mat tien|\\bmt|chieu ngang)\\s*[:=]?\\s*'+n+'(?:\\s*[-–—]\\s*'+n+')?\\s*m\\b','g')))keys.push('frontage:'+Math.max(captionNumber(m[1]),captionNumber(m[2]||m[1])));
+    for(const m of s.matchAll(new RegExp(n+'\\s*(trieu(?:\\s+dong)?|tr\\b|ty\\b|dong\\b|vnd\\b)(?:\\s*\\/\\s*(thang|th)\\b)?','g'))){const before=s.slice(0,m.index),rent=m[3]||/(?:gia thue|tien thue|thue)\s*[:=]?\s*$/.test(before),sale=/gia ban\s*[:=]?\s*$/.test(before)||isSale(listing)||listing.transactionType==='both';if(rent||sale)keys.push((rent?'rent:':'sale:')+floor+':'+captionNumber(m[1])*(m[2]==='ty'?1000:/^(?:dong|vnd)$/.test(m[2])?.000001:1));}
+    return keys;
+  }
+  const captionLineKey=value=>detailKey(value).replace(/^co /,'').replace(/\bve sinh\b/g,'wc').replace(/\bdien 3 pha\b/g,'dien ba pha').replace(/\bt(\d+)\b/g,'tang $1');
+  function authoredCaption(listing){
+    const title=publicCaption(listing.title)||'Thông tin BĐS',address=String(listing.address||'').trim();
+    const price=listing.transactionType==='both'?'Giá thuê: '+priceText(listing.rentalPrice??listing.price,listing.rentalPriceFrom??listing.priceFrom,{})+' · Giá bán: '+salePrice(listing.salePrice):isSale(listing)?'Giá bán: '+priceText(listing.price,listing.priceFrom,listing):'Giá thuê: '+priceText(listing.price,listing.priceFrom,listing);
+    const intro=[title,listing.code?'Mã tin: '+listing.code:'',address&&!/liên hệ.*vị trí/iu.test(address)&&!captionFold(title).includes(captionFold(address))?'Khu vực: '+address:'',Number(listing.size)>0?'Diện tích: '+sizeText(listing.size)+(listing.areaPerFloor?'/sàn':''):'',Number(listing.frontage)>0?'Mặt tiền: '+listing.frontage+' m':'',price];
+    const body=publicCaption(listing.description||'').split(/\n+/).flatMap(copyParts).flatMap(s=>s.split(/,\s*(?=(?:mặt tiền|diện tích|giá thuê|giá bán|có|container|vệ sinh|điện|phù hợp|không|mặt bằng)\b)/iu)).concat((listing.facts||[]).flatMap(copyParts));
+    const out=[],facts=new Set(),seen=new Set();
+    for(const [i,raw]of [...intro,...body].entries()){
+      const line=String(raw||'').replace(/<[^>]*>/g,'').replace(/https?:\/\/\S+|www\.\S+/gi,'').replace(/^[•●▪✓✅📍📐💰\s-]+/u,'').trim(),key=captionLineKey(line),folded=captionFold(line);
+      if(!line||!key||/^(?:lien he|hotline|vui long truy cap|xem chi tiet|anh minh hoa|banner minh hoa|ma tin\s*$)/.test(folded)||/^(?:vi tri|dia chi|khu vuc)$/.test(folded))continue;
+      if(/^(?:nguồn|nguon)\s*[:=]/iu.test(line)||/(?:gia\s+(?:sang nhuong|chuyen nhuong|nhuong|trao doi|thuong luong|chot|chu)|phuong an gia|hoa hong|phi moi gioi|chu nha|doi tac|nguon\s*:)/.test(folded))continue;
+      const metrics=captionFactKeys(line,listing),metricLine=/^(?:dien tich|dt\b|mat tien|mt\b|chieu ngang|gia thue|tien thue|gia ban|thue\s*\d|ban\s*\d|tang\s*\d|t\d|\d[\d.,]*\s*m)/.test(folded)&&!folded.replace(/\d+(?:[.,]\d+)*/g,' ').replace(/\b(?:dien tich|tung tang|mat tien|chieu ngang|gia thue|gia ban|tien thue|trieu dong|trieu|dong|thang|m2|mt|dt|m|ty|tr|vnd|tang|san|su dung|tu|la|rong|tong|ban|thue)\b/g,'').replace(/[\d\s]/g,'');
+      if(metrics.length&&metricLine&&metrics.every(k=>facts.has(k)))continue;
+      if(seen.has(key))continue;
+      // Preserve distinct floor areas, values and negations; exact prose duplicates collapse.
+      if(i>=intro.length&&!metrics.length&&out.some(s=>captionLineKey(s)===key))continue;
+      out.push(line);seen.add(key);for(const k of metrics)facts.add(k);
+    }
+    const heading=out.shift()||title,details=out.filter(line=>!/^Mã tin:/u.test(line));
+    const summary=[],features=[];for(const line of details)(/^(?:Khu vực|Diện tích|Mặt tiền|Giá thuê|Giá bán):/u.test(line)?summary:features).push(line.replace(/^(?:Khu vực|Diện tích):\s*/u,''));
+    return [[heading,...summary].join(' · '),features.map(line=>'• '+line).join('\n'),listing.isIllustration?'Ảnh minh họa tham khảo.':'','Liên hệ: 0906 215 365 (Call/Zalo)'].filter(Boolean).join('\n\n');
+  }
   function compactCaption(listing){
-    if(listing.adminAuthoredCopy===true)return [String(listing.title||''),listing.code?'Mã tin: '+listing.code:'',listing.address?'Khu vực: '+listing.address:'',Number(listing.size)>0?'Diện tích: '+sizeText(listing.size):'',Number(listing.frontage)>0?'Mặt tiền: '+listing.frontage+' m':'',listing.transactionType==='both'?'Giá thuê: '+priceText(listing.rentalPrice??listing.price,listing.priceFrom,{})+' · Giá bán: '+salePrice(listing.salePrice):isSale(listing)?'Giá bán: '+priceText(listing.price,listing.priceFrom,listing):'Giá thuê: '+priceText(listing.price,listing.priceFrom,listing),listing.transferPrice!=null?'Giá chuyển nhượng: '+listing.transferPrice+' triệu đồng':'',String(listing.description||''),listing.isIllustration?'Ảnh minh họa tham khảo.':'','Liên hệ: 0906 215 365 (Call/Zalo)'].filter(Boolean).join('\n');
+    if(listing.adminAuthoredCopy===true)return authoredCaption(listing);
 
     const address=String(listing.address||listing.area||'').trim();
     const heading=listing.type?(listing.transactionType==='both'?'Cho thuê / Bán ':isSale(listing)?'Bán ':listing.isTransfer?'Sang nhượng ':'Cho thuê ')+String(isSale(listing)&&listing.type==='Đất cho thuê'?'Đất':listing.type).toLocaleLowerCase('vi')+(address?' — '+address:''):publicCaption(listing.title)||'Bất động sản cho thuê';
@@ -74,7 +106,7 @@
       if(!folded||seen.has(folded)||selected.some(s=>captionFold(s).includes(folded)||folded.includes(captionFold(s))))continue;
       seen.add(folded);selected.push(line.replace(/[;；]+$/u,''));
     }
-    return [heading,listing.code?'Mã tin: '+listing.code:'',dimensions,...selected.map(s=>'• '+s),listing.isIllustration?'Ảnh minh họa tham khảo.':'','Liên hệ: 0906 215 365 (Call/Zalo)'].filter(Boolean).join('\n');
+    return [[heading,dimensions].filter(Boolean).join(' · '),selected.map(s=>'• '+s).join('\n'),listing.isIllustration?'Ảnh minh họa tham khảo.':'','Liên hệ: 0906 215 365 (Call/Zalo)'].filter(Boolean).join('\n\n');
   }
   const text = listing => compactCaption(listing)+'\nXem chi tiết: '+url(listing);
   if(typeof module!=='undefined'&&module.exports){module.exports={detailKey,detailCovered,detailFacts,technicalDetail,compactCaption,text,publicCaption,priceText,isSale,isDual,supportsTransaction,transactionView};return;}
