@@ -140,7 +140,7 @@
   }
   async function publicImageSources(listing){
     if(!String(listing.slug||'').startsWith('live-'))return imageSources(listing);
-    const r=await fetch('/api/files?action=public-media&slug='+encodeURIComponent(listing.slug),{cache:'no-store'});if(!r.ok)throw Error('Chưa kiểm tra được ảnh công khai.');const data=await r.json();return data.media.length?data.media.map(m=>'/api/files?action=media&public=1&id='+encodeURIComponent(m.id)+'&slug='+encodeURIComponent(listing.slug)):['/banner.png'];
+    const r=await fetch('/api/files?action=public-media&slug='+encodeURIComponent(listing.slug),{cache:'no-store'});if(!r.ok)throw Error('Chưa kiểm tra được ảnh công khai.');const data=await r.json();return data.media.length?data.media.map(m=>'/api/files?action=media&public=1&id='+encodeURIComponent(m.id)+'&slug='+encodeURIComponent(listing.slug)):[(listing.image&&listing.image.startsWith('/api/files?action=illustration&')&&new URL(listing.image,'https://nguonchothue.vn').searchParams.get('slug')===listing.slug)?listing.image:'/api/files?action=illustration&slug='+encodeURIComponent(listing.slug)];
   }
   async function prepare(listing){try{const sources=await publicImageSources(listing),r=await fetch(sources[0]);if(!r.ok)return null;const blob=await r.blob();return new File([blob],listing.code+'.jpg',{type:blob.type||'image/jpeg'});}catch{return null;}}
   function imageSources(listing){
