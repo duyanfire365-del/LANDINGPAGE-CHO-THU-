@@ -8,7 +8,7 @@ for(const contexts of [{},Object.fromEntries(rows.map(r=>[r.id,'street']))]){
  const result=allocateIllustrations(rows,{contexts}),families=new Set();
  for(const [i,r] of result.entries()){
   const p=r.public_data;if(rows[i].public_data.media.length){assert.equal(p.image,rows[i].public_data.image);continue;}
-  assert(p.illustrationAssetId,'Every current banner-only warehouse must get a compatible photo');assert.equal(p.illustrationProcedural,false);assert(p.image.includes('spacing50-v8'));assert(!families.has(p.illustrationOriginalId));families.add(p.illustrationOriginalId);
+  assert(p.illustrationAssetId,'Every current banner-only warehouse must get a compatible photo');assert.equal(p.illustrationProcedural,false);assert(p.image.includes('spacing50-v9'));assert(!families.has(p.illustrationOriginalId));families.add(p.illustrationOriginalId);
  }
  assert.equal(families.size,17);assert.deepEqual(allocateIllustrations(rows,{contexts}),result);
 }

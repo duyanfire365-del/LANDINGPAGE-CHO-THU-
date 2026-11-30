@@ -18,3 +18,13 @@ Bộ 108 ảnh bổ sung: 18 hàng ăn, 18 cafe, 9 spa, 6 nail + 3 mi, 9 tóc, 9
 Kho xưởng: ảnh có cùng dãy kệ/mái/bố cục được gom theo visualFamily, kể cả khác file hoặc quy mô. Nhóm dãy kệ 05/07/09 và ảnh warehouse-large dùng chung khoảng giãn 50 tin. Bổ sung 4 cảnh kho mặt ngoài, kho trống, xưởng gạch và khu bốc dỡ; các mặt ngoài tương tự cũng cùng family. Khi có số đo mặt tiền, ưu tiên ảnh có mặt tiền gần số đo hơn trong các ảnh hợp lệ. Ảnh người dùng cung cấp giữ nguyên. Phiên bản ảnh v6 làm mới bộ nhớ đệm sau đổi phân bổ.
 
 Ngày 29/11/2026: bổ sung 102 ảnh cho nhóm ít tin: 30 ảnh đất và 9 ảnh cho mỗi nhóm biệt thự/liền kề, chung cư, CHDV, phòng trọ, khách sạn/nhà nghỉ, ki-ốt, dự án lớn, BĐS khác. Văn phòng/nhà nguyên căn đã có kho ảnh riêng nên được giữ lại. Đất dùng chu kỳ 30 tin (29 tin xen giữa cùng ảnh), các loại khác giữ giãn 50 tin. Khi mô tả quá đặc thù làm hết ảnh hợp lệ, vẫn dùng đồ họa đúng loại thay vì ảnh sai loại. Đất không chịu kiểm tra số tầng/mặt tiền của ngoại thất nhà; loại cảnh được cố định theo danh mục để không nhận cảnh cửa hàng/cafe từ câu mô tả mô hình phù hợp. Ảnh thật giữ nguyên.
+
+November 30 reserve update: added 36 distinct local fictional photo illustrations
+(12 yard/multiuse and 24 gap-category reserves). Outdoor sports yards and commercial
+hardstands are separate pools; open yards no longer reject all stock photos.
+Two-storey corner commercial shells, small warehouses, large warehouses, three-storey
+corner villas, compact offices and small restaurants cover the reviewed gaps.
+Explicit no-food shorthand is respected without matching the word “khách”.
+The public allocator applies these pools to existing and new rent/sale listings;
+provided photos and the 50-post family spacing remain intact. URLs use spacing50-v9
+to retire cached diagrams. Publication does not call a paid image-generation API.
