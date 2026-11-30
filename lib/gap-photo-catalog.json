@@ -1,0 +1,379 @@
+[
+  {
+    "id": "context-gap-reserve-01",
+    "distinctOriginal": "context-gap-reserve-01",
+    "localSource": "../public/reference-images/context-gap-reserve-01.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-02",
+    "distinctOriginal": "context-gap-reserve-02",
+    "localSource": "../public/reference-images/context-gap-reserve-02.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-03",
+    "distinctOriginal": "context-gap-reserve-03",
+    "localSource": "../public/reference-images/context-gap-reserve-03.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-04",
+    "distinctOriginal": "context-gap-reserve-04",
+    "localSource": "../public/reference-images/context-gap-reserve-04.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-05",
+    "distinctOriginal": "context-gap-reserve-05",
+    "localSource": "../public/reference-images/context-gap-reserve-05.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-06",
+    "distinctOriginal": "context-gap-reserve-06",
+    "localSource": "../public/reference-images/context-gap-reserve-06.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-07",
+    "distinctOriginal": "context-gap-reserve-07",
+    "localSource": "../public/reference-images/context-gap-reserve-07.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "large",
+    "areaMin": 500,
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-08",
+    "distinctOriginal": "context-gap-reserve-08",
+    "localSource": "../public/reference-images/context-gap-reserve-08.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "large",
+    "areaMin": 500,
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-09",
+    "distinctOriginal": "context-gap-reserve-09",
+    "localSource": "../public/reference-images/context-gap-reserve-09.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "large",
+    "areaMin": 150,
+    "areaMax": 450,
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-10",
+    "distinctOriginal": "context-gap-reserve-10",
+    "localSource": "../public/reference-images/context-gap-reserve-10.jpg",
+    "category": "Kho xưởng",
+    "types": [
+      "Kho xưởng"
+    ],
+    "sector": "warehouse",
+    "scene": "warehouse",
+    "setting": "interior",
+    "scale": "large",
+    "areaMin": 150,
+    "areaMax": 450,
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-11",
+    "distinctOriginal": "context-gap-reserve-11",
+    "localSource": "../public/reference-images/context-gap-reserve-11.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "scale": "large",
+    "depictedFloors": 3,
+    "depictedFrontage": 12,
+    "corner": true,
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-12",
+    "distinctOriginal": "context-gap-reserve-12",
+    "localSource": "../public/reference-images/context-gap-reserve-12.jpg",
+    "category": "Biệt thự, nhà liền kề",
+    "types": [
+      "Biệt thự, nhà liền kề"
+    ],
+    "scene": "house",
+    "setting": "street",
+    "scale": "large",
+    "depictedFloors": 3,
+    "depictedFrontage": 12,
+    "corner": true,
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-13",
+    "distinctOriginal": "context-gap-reserve-13",
+    "localSource": "../public/reference-images/context-gap-reserve-13.jpg",
+    "category": "Văn phòng",
+    "types": [
+      "Văn phòng",
+      "Mặt bằng kinh doanh",
+      "Nhà nguyên căn"
+    ],
+    "sector": "office",
+    "scene": "workspace",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-14",
+    "distinctOriginal": "context-gap-reserve-14",
+    "localSource": "../public/reference-images/context-gap-reserve-14.jpg",
+    "category": "Văn phòng",
+    "types": [
+      "Văn phòng",
+      "Mặt bằng kinh doanh",
+      "Nhà nguyên căn"
+    ],
+    "sector": "office",
+    "scene": "workspace",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-15",
+    "distinctOriginal": "context-gap-reserve-15",
+    "localSource": "../public/reference-images/context-gap-reserve-15.jpg",
+    "category": "Mặt bằng kinh doanh",
+    "types": [
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "multiuse",
+    "scene": "shop",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-16",
+    "distinctOriginal": "context-gap-reserve-16",
+    "localSource": "../public/reference-images/context-gap-reserve-16.jpg",
+    "category": "Mặt bằng kinh doanh",
+    "types": [
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "multiuse",
+    "scene": "shop",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-17",
+    "distinctOriginal": "context-gap-reserve-17",
+    "localSource": "../public/reference-images/context-gap-reserve-17.jpg",
+    "category": "Mặt bằng kinh doanh",
+    "types": [
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "restaurant",
+    "scene": "restaurant",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-18",
+    "distinctOriginal": "context-gap-reserve-18",
+    "localSource": "../public/reference-images/context-gap-reserve-18.jpg",
+    "category": "Mặt bằng kinh doanh",
+    "types": [
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "restaurant",
+    "scene": "restaurant",
+    "setting": "interior",
+    "scale": "medium",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-19",
+    "distinctOriginal": "context-gap-reserve-19",
+    "localSource": "../public/reference-images/context-gap-reserve-19.jpg",
+    "category": "Mặt bằng kinh doanh",
+    "types": [
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "restaurant",
+    "scene": "restaurant",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-20",
+    "distinctOriginal": "context-gap-reserve-20",
+    "localSource": "../public/reference-images/context-gap-reserve-20.jpg",
+    "category": "Mặt bằng kinh doanh",
+    "types": [
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "restaurant",
+    "scene": "restaurant",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-21",
+    "distinctOriginal": "context-gap-reserve-21",
+    "localSource": "../public/reference-images/context-gap-reserve-21.jpg",
+    "category": "Văn phòng",
+    "types": [
+      "Văn phòng",
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "office",
+    "scene": "workspace",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-22",
+    "distinctOriginal": "context-gap-reserve-22",
+    "localSource": "../public/reference-images/context-gap-reserve-22.jpg",
+    "category": "Văn phòng",
+    "types": [
+      "Văn phòng",
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "office",
+    "scene": "workspace",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-23",
+    "distinctOriginal": "context-gap-reserve-23",
+    "localSource": "../public/reference-images/context-gap-reserve-23.jpg",
+    "category": "Văn phòng",
+    "types": [
+      "Văn phòng",
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "office",
+    "scene": "workspace",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  },
+  {
+    "id": "context-gap-reserve-24",
+    "distinctOriginal": "context-gap-reserve-24",
+    "localSource": "../public/reference-images/context-gap-reserve-24.jpg",
+    "category": "Mặt bằng kinh doanh",
+    "types": [
+      "Mặt bằng kinh doanh"
+    ],
+    "sector": "multiuse",
+    "scene": "shop",
+    "setting": "interior",
+    "scale": "small",
+    "author": "Nguonchothue.vn — generated illustration",
+    "license": "Generated fictional scene, not a photo of a listed property"
+  }
+]
