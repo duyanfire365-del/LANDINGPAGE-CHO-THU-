@@ -129,7 +129,8 @@
     }
   }
   async function copyLink(listing,element){
-    const link=url(listing);let ok=false;
+    const preview=new URL(url(listing));if(String(listing.slug||'').startsWith('live-'))preview.searchParams.set('share','2-'+String(listing.contentRevision||'initial'));
+    const link=preview.href;let ok=false;
     try{await navigator.clipboard.writeText(link);ok=true;}catch{
       const field=document.createElement('textarea');field.value=link;field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();try{ok=document.execCommand('copy');}catch{}field.remove();
     }

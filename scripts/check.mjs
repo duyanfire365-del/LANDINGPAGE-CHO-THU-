@@ -19,3 +19,8 @@ for(const pattern of patterns)assert.ok(handlers.some(file=>matchesGlob(file,pat
 console.log('Vercel function configuration: '+handlers.length+' handlers, no overlapping or unused rules.');
 
 for(const [pattern,rule]of Object.entries(config.functions||{})){if(typeof rule.includeFiles==='string'){assert(rule.includeFiles.length<=256,'Vercel includeFiles exceeds 256 characters: '+pattern);for(const file of ['public/hanoi-legacy-wards.json','public/listings.json','public/sharing.js'])assert(matchesGlob(file,rule.includeFiles),'Required runtime file missing from includeFiles: '+file);}}
+
+// A static tin.html wins over the /tin rewrite with Vercel cleanUrls.
+assert(!(await readdir('public')).includes('tin.html'),'Static tin.html must not shadow server-rendered property metadata');
+assert(config.rewrites.some(r=>r.source==='/tin'&&r.destination==='/api/property'));
+assert(matchesGlob('lib/property-shell.html',config.functions['api/*.mjs'].includeFiles),'Property shell must be bundled');
