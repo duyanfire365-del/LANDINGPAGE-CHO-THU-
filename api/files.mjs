@@ -1,3 +1,4 @@
+import {ensureUsdRate} from '../lib/usd-pricing.mjs';
 import {canReadAsset,isPublicAsset,accessOf,inspectAsset,mediaEntry,assetBytes} from '../lib/media-access.mjs';
 import {newsCover} from '../lib/news.mjs';
 import {footerLogoImage} from '../lib/site-content.mjs';
@@ -116,7 +117,7 @@ export default async function handler(req,res){
    // Extract suggestions only; never publish a source document automatically.
    const type=categories.find(c=>text.toLocaleLowerCase('vi').includes(c.toLocaleLowerCase('vi')))||'';
    const area=areas.find(a=>text.toLocaleLowerCase('vi').includes(a.toLocaleLowerCase('vi')))||'';
-   let pricing={price:null,size:null,pricePerM2:null,priceBasis:'monthly'};try{pricing=extractRentPricing(text)}catch{}
+   let pricing={price:null,size:null,pricePerM2:null,priceBasis:'monthly'};try{await ensureUsdRate(text);pricing=extractRentPricing(text)}catch(error){if(error.status===503)throw error;}
    return send(res,200,{text,items:[{title:'',location:'',description:'',area,type,...pricing,sourceInfo:extractSourceInfo(text),privateAddress:'',hashtags:(text.match(/#[\p{L}\p{N}_]+/gu)||[]).join(' ')}],source:'text',reviewRequired:true});
   }
   return send(res,400,{error:'Yêu cầu không hợp lệ.'});

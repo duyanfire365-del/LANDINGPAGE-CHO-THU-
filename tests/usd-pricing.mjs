@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {ensureUsdRate,usdAudit,vndSourceCopy} from '../lib/usd-pricing.mjs';
+import {extractRentPricing} from '../lib/source-pricing.mjs';
+import {extractByRules} from '../lib/source-rules.mjs';
+import {validateExtraction} from '../lib/source-automation.mjs';
+import {trustedDraft} from '../lib/trusted-intake.mjs';
+let calls=0;global.fetch=async()=>{calls++;return {ok:true,json:async()=>({date:new Date().toISOString().slice(0,10),usd:{vnd:26000}})}};
+await ensureUsdRate('Giá 1.000 USD');
+for(const price of ['1.000 USD','1,000 USD','1000usd','US$1,000','$1000','USD 1000','1.000 đô la Mỹ']){const source='Cho thuê văn phòng Hà Đông\nDiện tích 100m²\nGiá thuê: '+price+'/tháng\nCọc 2000 USD\nPhí môi giới 100 USD';const p=extractRentPricing(source);assert.equal(p.price,26,price);assert(source.includes(p.priceEvidence));assert.equal(validateExtraction(extractByRules(source,{allowIncomplete:true,allowUncertain:true}),source,{allowIncomplete:true}).price,26);}
+assert.equal(calls,1);
+for(const value of ['1k USD','1 nghìn USD'])assert.equal(extractRentPricing('Diện tích 100m2\nGiá thuê '+value+'/tháng').price,26);assert.equal(extractRentPricing('Diện tích 100m2\nGiá bán 1 triệu USD').price,26000);assert(vndSourceCopy('1 triệu USD').includes('26.000.000.000 đồng'));
+const unit='Cho thuê văn phòng Hà Đông\nDiện tích 100m²\nGiá thuê: 12,5 USD/m²/tháng';const p=extractRentPricing(unit);assert.equal(p.pricePerM2,325000);assert.equal(p.price,32.5);
+const sale='Bán nhà Hà Đông\nDiện tích 100m²\nGiá bán 200.000 USD';assert.equal(extractByRules(sale).price,5200);
+const both='Cho thuê hoặc bán văn phòng Hà Đông\nDiện tích 100m²\nGiá thuê 1000 USD/tháng\nGiá bán 200000 USD';assert.equal(extractRentPricing(both,{transaction:'rent'}).price,26);assert.equal(extractRentPricing(both,{transaction:'sale'}).price,5200);
+assert.equal(extractRentPricing('Diện tích 100m2\nGiá thuê 26 triệu/tháng').price,26);
+assert.equal(extractRentPricing('Diện tích 100m2\nGiá thuê 1000–2000 USD/tháng',{allowUncertain:true,allowIncomplete:true}).price,null);
+const draft=await trustedDraft({text:unit});assert.equal(draft.public_data.price,32.5);assert.equal(draft.private_data.currencyConversion.rate,26000);assert.equal(draft.private_data.sourceText,unit);assert(!/USD/i.test(draft.public_data.description));assert.equal(usdAudit(unit).asOf,new Date().toISOString().slice(0,10));assert(vndSourceCopy('Giá $1000/tháng').includes('26.000.000 đồng/tháng'));
+console.log('PASS USD rent/sale, prefix/suffix, decimals, per-m², both transactions, raw evidence, private audit, source preservation, VND unchanged and single cached fetch.');
+const cold=await import('../lib/usd-pricing.mjs?failure-case');let fallbackCalls=0;global.fetch=async()=>{fallbackCalls++;return {ok:true,json:async()=>({date:'2020-01-01',usd:{vnd:26000}})}};await assert.rejects(cold.ensureUsdRate('Giá thuê 1000 USD'),e=>e.status===503);assert.equal(fallbackCalls,2);assert.equal(await cold.ensureUsdRate('Giá 26 triệu/tháng'),null);assert.equal(fallbackCalls,2);
+const fallback=await import('../lib/usd-pricing.mjs?fallback-case');let attempts=0;global.fetch=async()=>{if(++attempts===1)throw Error('temporary outage');return {ok:true,json:async()=>({date:new Date().toISOString().slice(0,10),usd:{vnd:26100}})}};assert.equal((await fallback.ensureUsdRate('$1000')).rate,26100);assert.equal(attempts,2);
+console.log('PASS stale/unavailable rates stop conversion, second free feed recovers, VND requires no rate lookup.');
