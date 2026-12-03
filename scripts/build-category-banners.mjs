@@ -24,4 +24,4 @@ console.log('Built '+categories.length+' category illustration banners.');
 await (await import('../lib/illustration-library-build.mjs')).buildIllustrationLibrary();
 
 // Keep static detail pages, sharing metadata and browser data in sync with reviewed public records.
-execFileSync('python3',['scripts/build-listing-pages.py'],{cwd:new URL('..',import.meta.url),stdio:'inherit'});
+execFileSync(process.env.PYTHON || 'python3',['scripts/build-listing-pages.py'],{cwd:new URL('..',import.meta.url),stdio:'inherit'});

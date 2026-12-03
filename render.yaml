@@ -1,15 +1,12 @@
 services:
   - type: web
     name: webchothue
-    runtime: node
+    runtime: docker
     plan: free
     region: singapore
-    buildCommand: npm ci && node scripts/build-category-banners.mjs
-    startCommand: npm start
+    dockerfilePath: ./Dockerfile
     healthCheckPath: /healthz
     envVars:
-      - key: NODE_VERSION
-        value: 24.22.3
       - key: SITE_URL
         sync: false
       - key: SUPABASE_URL
