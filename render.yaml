@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: webchothue
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && node scripts/build-category-banners.mjs
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.3
+      - key: SITE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ADMIN_SECRET
+        sync: false

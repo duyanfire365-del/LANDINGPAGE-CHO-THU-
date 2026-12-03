@@ -1,5 +1,6 @@
 import {execFileSync} from 'node:child_process';
 import sharp from 'sharp';
+import {fileURLToPath} from 'node:url';
 import {watermarkImage,zaloQR,qrPlacement} from '../lib/image-branding.mjs';
 import {mkdir} from 'node:fs/promises';
 const categories=[['mb','Mặt bằng kinh doanh','#a34532','shop'],['vp','Văn phòng','#385d84','office'],['kx','Kho xưởng','#3d6867','warehouse'],['nc','Nhà nguyên căn','#a77339','house'],['chcc','Căn hộ chung cư','#536a94','office'],['chdv','Căn hộ dịch vụ','#79648e','office'],['pt','Phòng trọ','#6b805d','house'],['bt','Biệt thự, nhà liền kề','#727944','villa'],['ko','Ki-ốt','#aa5a4b','shop'],['dat','Đất cho thuê','#567b4b','land'],['bds','Bất động sản cho thuê','#826b5c','house']];
@@ -17,7 +18,7 @@ for(const [key,title,color,kind] of categories){
  const branded=await watermarkImage(base,{format:'png',qr:false});
  const {left,top,size}=qrPlacement(1200,800,{layout:'banner'});
  const qr=await sharp(zaloQR()).resize(size,size,{kernel:'nearest'}).png().toBuffer();
- await sharp(branded).composite([{input:qr,left,top}]).png().toFile(new URL('../public/banners/'+key+'.png',import.meta.url).pathname);
+ await sharp(branded).composite([{input:qr,left,top}]).png().toFile(fileURLToPath(new URL('../public/banners/'+key+'.png',import.meta.url)));
 }
 console.log('Built '+categories.length+' category illustration banners.');
 await (await import('../lib/illustration-library-build.mjs')).buildIllustrationLibrary();
